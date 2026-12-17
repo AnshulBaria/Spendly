@@ -26,6 +26,10 @@
         </p>
         <div class="hero-actions">
             <a href="{{ url_for('register') }}" class="btn-primary">Start tracking free</a>
+            <button type="button" class="btn-ghost btn-video-trigger" data-video-modal-open>
+                <span class="play-badge" aria-hidden="true">▶</span>
+                See how it works
+            </button>
             <a href="{{ url_for('login') }}" class="btn-ghost">Sign in</a>
         </div>
         <div class="hero-trust" aria-label="Product highlights">
@@ -214,5 +218,24 @@
         </div>
     </div>
 </section>
+
+<div class="video-modal" id="how-it-works-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" hidden data-video-modal>
+    <div class="video-modal-dialog">
+        <div class="video-modal-header">
+            <h2 class="video-modal-title" id="video-modal-title">How Spendly works</h2>
+            <button type="button" class="video-modal-close" aria-label="Close video modal" data-video-modal-close>&times;</button>
+        </div>
+        <div class="video-modal-frame-wrap">
+            <iframe
+                class="video-modal-iframe"
+                title="Spendly walkthrough video"
+                src=""
+                data-video-src="#"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
 
 {% endblock %}
